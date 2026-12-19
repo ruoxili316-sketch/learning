@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="A practical guide to logistics transportation modes, their advantages and tradeoffs, and how intermodal shipping connects them.">
+  <title>Moving Goods — A guide to transportation modes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        <span>Moving Goods</span>
+      </a>
+      <div class="nav-links">
+        <a href="#modes">Modes</a>
+        <a href="#intermodal">Intermodal</a>
+        <a class="nav-cta" href="#estimator">Estimate cost <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow">A field guide to freight</span>
+        <h1 id="hero-title">Every shipment has a <span>way to go.</span></h1>
+        <p>From a local truck run to a container crossing an ocean, explore how each transport mode moves goods—and what you trade for speed, reach, and cost.</p>
+        <div class="hero-actions">
+          <a class="button" href="#modes">Explore the modes <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#intermodal">See how they connect</a>
+          <a class="button secondary" href="#estimator">Estimate a cost</a>
+        </div>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="Illustration of freight moving between an origin, a transfer hub, and a destination">
+        <svg class="route-line" viewBox="0 0 520 360" fill="none" aria-hidden="true">
+          <path d="M92 79C176 64 183 164 280 156C361 149 348 256 437 275" stroke="#237B57" stroke-width="2.5" stroke-dasharray="7 8" stroke-linecap="round"/>
+          <circle cx="92" cy="79" r="6" fill="#237B57"/>
+          <circle cx="280" cy="156" r="6" fill="#E59A55"/>
+          <circle cx="437" cy="275" r="6" fill="#237B57"/>
+          <path d="M397 274h31m-23-8 8 8-8 8" stroke="#237B57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="route-card origin">
+          <span class="route-icon" aria-hidden="true">📦</span>
+          <span><strong>Origin</strong><small>Goods ready to move</small></span>
+        </div>
+        <div class="route-card hub">
+          <span class="route-icon" aria-hidden="true">🚆</span>
+          <span><strong>Transfer hub</strong><small>Modes work together</small></span>
+        </div>
+        <div class="route-card destination">
+          <span class="route-icon" aria-hidden="true">🏁</span>
+          <span><strong>Destination</strong><small>Delivery completed</small></span>
+        </div>
+        <span class="route-note">One connected journey</span>
+      </div>
+    </section>
+
+    <section class="section wrap" id="modes" aria-labelledby="modes-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">The building blocks</span>
+          <h2 id="modes-title">Six ways to move freight</h2>
+        </div>
+        <p>No single mode wins every time. The best fit depends on distance, delivery window, cargo, and budget.</p>
+      </div>
+
+      <div class="mode-grid">
+        <article class="mode-card">
+          <div class="card-top"><span class="mode-icon" aria-hidden="true">🚚</span><span class="mode-number">01 / TRUCKLOAD</span></div>
+          <h3>Truckload</h3>
+          <p class="intro">A dedicated truck carries a full trailer of goods directly from pickup to destination.</p>
+          <p class="best-for"><strong>Best for</strong> Large shipments that can fill most of a trailer</p>
+          <div class="tradeoffs">
+            <div class="tradeoff"><strong>Pros</strong><span>Door-to-door flexibility; direct routes; less handling than shared loads.</span></div>
+            <div class="tradeoff con"><strong>Cons</strong><span>Can be costly for smaller shipments; traffic and fuel costs affect timing and price.</span></div>
+          </div>
+        </article>
+
+        <article class="mode-card">
+          <div class="card-top"><span class="mode-icon" aria-hidden="true">🚆</span><span class="mode-number">02 / RAIL</span></div>
+          <h3>Rail</h3>
+          <p class="intro">Freight trains move large volumes along established rail networks.</p>
+          <p class="best-for"><strong>Best for</strong> Heavy cargo and long inland distances</p>
+          <div class="tradeoffs">
+            <div class="tradeoff"><strong>Pros</strong><span>Efficient for bulk loads; dependable schedules on major corridors.</span></div>
+            <div class="tradeoff con"><strong>Cons</strong><span>Fixed routes; usually needs trucks for first and final delivery.</span></div>
+          </div>
+        </article>
+
+        <article class="mode-card">
+          <div class="card-top"><span class="mode-icon" aria-hidden="true">✈️</span><span class="mode-number">03 / AIR</span></div>
+          <h3>Air</h3>
+          <p class="intro">Aircraft connect distant markets quickly for time-sensitive shipments.</p>
+          <p class="best-for"><strong>Best for</strong> Urgent, valuable, or perishable goods</p>
+          <div class="tradeoffs">
+            <div class="tradeoff"><strong>Pros</strong><span>Fast over long distances; global reach; frequent connections.</span></div>
+            <div class="tradeoff con"><strong>Cons</strong><span>Typically the costliest option; weight, size, and emissions matter.</span></div>
+          </div>
+        </article>
+
+        <article class="mode-card">
+          <div class="card-top"><span class="mode-icon" aria-hidden="true">🚢</span><span class="mode-number">04 / OCEAN</span></div>
+          <h3>Ocean</h3>
+          <p class="intro">Container ships and bulk carriers link ports around the world.</p>
+          <p class="best-for"><strong>Best for</strong> International cargo that can travel by sea</p>
+          <div class="tradeoffs">
+            <div class="tradeoff"><strong>Pros</strong><span>Moves huge volumes; low cost per unit for many long-haul loads.</span></div>
+            <div class="tradeoff con"><strong>Cons</strong><span>Long transit times; port schedules and congestion add uncertainty.</span></div>
+          </div>
+        </article>
+
+        <article class="mode-card">
+          <div class="card-top"><span class="mode-icon" aria-hidden="true">🛶</span><span class="mode-number">05 / WATERWAY</span></div>
+          <h3>Inland waterway</h3>
+          <p class="intro">Barges and vessels carry freight on navigable rivers, canals, and lakes.</p>
+          <p class="best-for"><strong>Best for</strong> Heavy or bulky freight near waterways</p>
+          <div class="tradeoffs">
+            <div class="tradeoff"><strong>Pros</strong><span>High capacity; fuel-efficient for suitable routes and cargo.</span></div>
+            <div class="tradeoff con"><strong>Cons</strong><span>Limited network; water levels and weather can disrupt service.</span></div>
+          </div>
+        </article>
+
+        <article class="mode-card">
+          <div class="card-top"><span class="mode-icon" aria-hidden="true">🛢️</span><span class="mode-number">06 / PIPELINE</span></div>
+          <h3>Pipeline</h3>
+          <p class="intro">Dedicated pipe networks move liquids, gases, and some slurries continuously.</p>
+          <p class="best-for"><strong>Best for</strong> Steady flows of compatible materials</p>
+          <div class="tradeoffs">
+            <div class="tradeoff"><strong>Pros</strong><span>Consistent, high-volume movement with little road congestion.</span></div>
+            <div class="tradeoff con"><strong>Cons</strong><span>Very limited flexibility; high infrastructure and monitoring needs.</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section intermodal-section" id="intermodal" aria-labelledby="intermodal-title">
+      <div class="intermodal-layout wrap">
+        <div class="intermodal-copy">
+          <span class="eyebrow">Better together</span>
+          <h2 id="intermodal-title">Intermodal: one shipment, multiple modes.</h2>
+          <p>Intermodal transport combines two or more modes—often truck, rail, and ship—while keeping goods in the same container. The container transfers between vehicles, so the cargo itself is handled less often.</p>
+          <ul class="benefits">
+            <li><span class="check" aria-hidden="true">✓</span><span>Use trucks for local access and rail or ocean for efficient long-haul legs.</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span>Reduce repeated loading and unloading when containers transfer between modes.</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span>Balance cost, reach, and delivery speed across one connected route.</span></li>
+            <li><span class="check" aria-hidden="true">✓</span><span>Plan for terminal transfers, handoffs, and coordination between carriers.</span></li>
+          </ul>
+        </div>
+        <div class="journey" aria-label="Example intermodal route: truck to rail to ship to truck">
+          <p class="journey-label">A typical container journey</p>
+          <div class="journey-steps">
+            <div class="journey-step"><span class="mode-icon" aria-hidden="true">🚚</span><span>Truck</span></div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+            <div class="journey-step"><span class="mode-icon" aria-hidden="true">🚆</span><span>Rail</span></div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+            <div class="journey-step"><span class="mode-icon" aria-hidden="true">🚢</span><span>Ocean</span></div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+            <div class="journey-step"><span class="mode-icon" aria-hidden="true">🚚</span><span>Truck</span></div>
+          </div>
+          <p class="container-note">The container moves between vehicles at transfer points. Intermodal can lower overall costs on some routes, but extra handoffs may add time and coordination.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section estimator-section wrap" id="estimator" aria-labelledby="estimator-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Plan a shipment</span>
+          <h2 id="estimator-title">Get a rough cost estimate</h2>
+        </div>
+        <p>Choose a transport mode and enter a distance to see how a simple sample rate model works.</p>
+      </div>
+      <div class="estimator-card">
+        <form class="estimator-form" id="estimate-form">
+          <div class="form-field">
+            <label for="estimate-mode">Transport mode</label>
+            <select id="estimate-mode" name="mode">
+              <option value="truckload">Truckload</option>
+              <option value="rail">Rail</option>
+              <option value="air">Air</option>
+              <option value="ocean">Ocean</option>
+              <option value="waterway">Inland waterway</option>
+              <option value="pipeline">Pipeline</option>
+              <option value="intermodal">Intermodal</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="estimate-distance">Distance</label>
+            <div class="distance-input">
+              <input id="estimate-distance" name="distance" type="number" min="1" step="any" value="500" required inputmode="decimal">
+              <select id="estimate-unit" name="unit" aria-label="Distance unit">
+                <option value="mi">miles</option>
+                <option value="km">kilometers</option>
+              </select>
+            </div>
+          </div>
+          <p class="model-assumption" id="model-assumption"></p>
+          <button class="button calculate-button" type="submit">Calculate estimate <span aria-hidden="true">→</span></button>
+        </form>
+
+        <div class="estimate-result" aria-live="polite" aria-atomic="true">
+          <span class="result-label">Illustrative estimate · USD</span>
+          <strong class="result-value" id="estimate-value">Ready when you are</strong>
+          <p class="result-breakdown" id="estimate-breakdown">Enter a distance and calculate to see an example.</p>
+          <p class="result-disclaimer">Example rates only—not a quote. Actual costs depend on cargo weight and size, route, fuel, service level, and carrier pricing.</p>
+        </div>
+      </div>
+      <p class="estimate-footnote">Sample formula: base fee + distance × mode rate. Kilometers are converted to miles. The sample rates are teaching assumptions, not current market prices.</p>
+    </section>
+
+    <section class="section guide-section wrap" id="choose" aria-labelledby="choose-title">
+      <div class="guide-box">
+        <div>
+          <span class="eyebrow">A quick starting point</span>
+          <h2 id="choose-title">Start with what matters most.</h2>
+          <p>Compare the full journey—not just the main leg. Cargo needs, route availability, handling, and local delivery all shape the right choice.</p>
+        </div>
+        <div class="guide-list">
+          <div class="guide-item"><strong>Need it there fast?</strong><span>Air is often fastest over long distances; road can be fastest for nearby destinations.</span></div>
+          <div class="guide-item"><strong>Moving a lot, far away?</strong><span>Rail or ocean can be cost-effective when the route and schedule fit.</span></div>
+          <div class="guide-item"><strong>Going door to door?</strong><span>Road offers access to more pickup and delivery points.</span></div>
+          <div class="guide-item"><strong>Combining distance and access?</strong><span>Intermodal connects long-haul efficiency with local pickup and delivery.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <span>Moving Goods · A simple guide to freight transportation</span>
+      <span>Mode performance varies by route, cargo, and service.</span>
+    </div>
+  </footer>
+</body>
+</html>
